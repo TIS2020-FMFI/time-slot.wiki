@@ -12,7 +12,7 @@ Stretnutie členov tímu, diskutovanie práce s Git-om, oboznámenie členov tí
 
 ## Výsledky stretnutia
 
-Všetci členovia tímu boli poučení s prácou s Git-om, bol vytvorený prvý spis otázok naplánovaných pre zadávateľa (viď. sekcia Otázky pre zadávateľa), dohodnutý termín stretnutia so zadávateľom.
+Všetci členovia tímu boli poučení s prácou s Git-om, bol vytvorený prvý spis otázok naplánovaných pre zadávateľa, dohodnutý termín stretnutia so zadávateľom.
 
 **Rozdelenie rolí**
 * Ondrej - implementácia
