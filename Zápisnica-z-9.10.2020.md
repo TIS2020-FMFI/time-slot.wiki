@@ -16,7 +16,7 @@ Zhrnutie zistených problémov o chýbajúcich informáciach zo strany zadávate
 * chýbajúce informácie o najbližšom termíne stretnutia,
 * chýbajúci kontakt na IT oddelenie spoločnosti.
 
-Diskusia na tému socketovej komunikácie na webe, jej problémov a znalostí tímu o navrhovaných technológiach:
+Diskusia na tému socketovej komunikácie na webe, jej problémov a znalostí tímu o navrhovaných technológiách:
 * MySQL (Ondrej, Simona, Timo, David),
 * PostgreSQL (Ondrej, David),
 * Oracle,
