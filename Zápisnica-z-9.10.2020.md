@@ -14,7 +14,7 @@ Hrubé zreferovanie informácií z prvého meetingu so zadávateľom + diskusia 
 
 Zhrnutie zistených problémov o chýbajúcich informáciach zo strany zadávateľa:
 * chýbajúce informácie o najbližšom termíne stretnutia,
-* chýbajúci kontakt na IT oddelenie zo spoločnosti.
+* chýbajúci kontakt na IT oddelenie spoločnosti.
 
 Diskusia na tému socketovej komunikácie na webe, jej problémov a znalostí tímu o navrhovaných technológiach:
 * MySQL (Ondrej, Simona, Timo, David),
