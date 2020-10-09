@@ -27,4 +27,4 @@ Diskusia na tému socketovej komunikácie na webe, jej problémov a znalostí t�
 
 Vyriešenie problému prihlasovania / registrácie do systému za pomoci interného kódu poskytnutého administrátorom.
 
-Problém manipulácie s rezervovaným time-slotom v prípade nepríchodu kamionistu. Riešenie - nastaviť všetky time-sloty na hodnotu "Nie" (nedošiel), v prípade príchodu sa len mení na "Áno". Odstránenie `while (true)` cyklu, ktorý by musel bežať na databáze každodenne v určitých hodinách.
+Problém manipulácie s rezervovaným time-slotom v prípade nepríchodu kamionistu. Riešenie - nastaviť všetky time-sloty na hodnotu "Nie" (nedošiel), v prípade príchodu sa len zmení na "Áno". Odstránenie `while (true)` cyklu, ktorý by musel bežať na databáze každodenne v určitých hodinách.
