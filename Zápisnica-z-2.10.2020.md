@@ -20,7 +20,7 @@ Všetci členovia tímu boli poučení s prácou s Git-om, bol vytvorený prvý 
 * David - manažment práce
 * Timo - dokumentácia
 
-**Pravidelné týždňové stretnutie tímu**
+**Pravidelné týždňové stretnutie členov tímu**
 * Piatok, 16:00 - 17:00
 
 **Pravidelné týždňové stretnutie tímu s vyučujúcim**
