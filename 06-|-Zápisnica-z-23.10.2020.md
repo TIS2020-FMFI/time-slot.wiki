@@ -24,10 +24,10 @@
 * Boli pripravené prvé dizajnové návrhy aplikácie a následné boli tieto návrhy vysvetlené.
 * Hodnotenie kamionistov bude zmenené, nebude tam Prišiel-Neprišiel ale bude tam len či prišiel.
 * Boli sme upozornený, že zápisnica musí vyzerať inak a že sa píše už počas stretnutia. Agendu si treba pripraviť ešte pred stretnutím. 
-* V návrhu sa musí objaviť: ** Používateľské rozhranie 
-                            ** Dátový model.
-                            ** Aké knižnice budeme používať.
-                            ** Konfig, popísať jeho formát.
+* V návrhu sa musí objaviť: * Používateľské rozhranie 
+                            * Dátový model.
+                            * Aké knižnice budeme používať.
+                            * Konfig, popísať jeho formát.
 
 * Treba prediskutovať na aké časti sa projekt delí a z toho by nám malo vyplynúť, ktorá architektúra je najlepšia.
 * V aplikácií budeme používať nasledovné programovanie jazyky: class PHP, Javascript, HTML, boostrepové CSS, Ajax
