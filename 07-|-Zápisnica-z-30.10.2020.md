@@ -21,10 +21,10 @@
 ## Výsledky stretnutia
 * Katalóg bol poslaný ale zadávateľ ešte neodpísal.
 * Ukážka dizajnu stránky
-* Link na State diagram https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XODb3Xp6ZK6XBbAr5b
 * Vrátnikovi sa bude zobrazovať príchod kamiónov len v daný deň.
 * Treba ukázať dizajn zadávateľovi 
 * Aký časový odstup od príchodu môžeme počítať za čas vrámci timeslotu.
+* Link na State diagram https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XODb3Xp6ZK6XBbAr5b
 
 ## Úlohy na nasledujúci týždeň
 Simona- Spraviť Component diagram. 
