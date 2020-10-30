@@ -27,8 +27,8 @@
 * Link na State diagram https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XODb3Xp6ZK6XBbAr5b
 
 ## Úlohy na nasledujúci týždeň
-Simona- Spraviť Component diagram. 
-Timotej- podrobná špecifikácia vonkajších interfejsov
-Dávid- podrobná špecifikácia vonkajších interfejsov
-Ondrej- návrh dátového modelu model
+*Simona- Spraviť Component diagram. 
+*Timotej- podrobná špecifikácia vonkajších interfejsov
+*Dávid- podrobná špecifikácia vonkajších interfejsov
+*Ondrej- návrh dátového modelu model
 
