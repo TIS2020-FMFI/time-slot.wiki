@@ -6,7 +6,7 @@
 
 ## Úlohy, ktoré boli spravené za minulý týždeň
 * Ondrej- UML class diagram.
-* Simona- Začatie Component Diagram.   
+* Simona- Začať Component Diagram.   
 * Timotej- Prerobiť State digram.
 * Dávid- UML class diagram. 
 
