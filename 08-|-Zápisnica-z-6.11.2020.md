@@ -20,8 +20,8 @@
 
 
 ## Úlohy na nasledujúci týždeň
-* Simona- Dohodnúť stretnutie so zadávateľom. 
-* Timotej- 
-* Dávid- 
-* Ondrej- 
-
+* Simona - component diagram, zorganizovat stretko so zadavatelom, 
+* Timotej - state diagram,
+* Dávid - plan pisania kodu, component diagram, class diagram front-end,
+* Ondrej - plan pisania kodu, class diagram front-end,
+* Všetci - rozbehanie kodu na gite - priecinok, TIS, stretko so zadavatelom.
