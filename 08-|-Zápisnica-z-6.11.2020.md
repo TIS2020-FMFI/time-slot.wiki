@@ -5,9 +5,9 @@
 **Prítomní:** Všetci
 
 ## Úlohy, ktoré boli spravené za minulý týždeň
-* Ondrej- UML class diagram. Návrh a dizajn stránky.
-* Simona- Poslanie katalógu požiadaviek zadávateľovi na jeho schválenie.   
-* Timotej- Zápisnica, spraviť State diagram.
+* Ondrej- UML class diagram.
+* Simona- Začatie Component Diagram.   
+* Timotej- Prerobiť State digram.
 * Dávid- UML class diagram. 
 
 
@@ -17,16 +17,11 @@
 * Rozdelenie úloh
 
 ## Výsledky stretnutia
-* Katalóg bol poslaný ale zadávateľ ešte neodpísal.
-* Ukážka dizajnu stránky
-* Vrátnikovi sa bude zobrazovať príchod kamiónov len v daný deň.
-* Link na State diagram https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XODb3Xp6ZK6XBbAr5b
-* Treba ukázať dizajn zadávateľovi 
-* Aký časový odstup od príchodu môžeme počítať za čas vrámci timeslotu?
+
 
 ## Úlohy na nasledujúci týždeň
-* Simona- Spraviť Component diagram. 
-* Timotej- podrobná špecifikácia vonkajších interfejsov
-* Dávid- podrobná špecifikácia vonkajších interfejsov
-* Ondrej- návrh dátového modelu model
+* Simona- Dohodnúť stretnutie so zadávateľom. 
+* Timotej- 
+* Dávid- 
+* Ondrej- 
 
