@@ -5,10 +5,10 @@
 **Prítomní:** Všetci
 
 ## Úlohy, ktoré boli spravené za minulý týždeň
-* Ondrej- UML class diagram.
+* Ondrej- UML class diagram front-end.
 * Simona- Začať Component Diagram.   
 * Timotej- Prerobiť State digram.
-* Dávid- UML class diagram. 
+* Dávid- UML class diagram front-end. 
 
 ## Agenda
 * Kontrolovanie minulo-týždňových úloh
