@@ -16,11 +16,12 @@
 * Rozdelenie úloh
 
 ## Výsledky stretnutia
-
+* Pripravenie tabuľky v databáze pre TimeSlot, export
+* Pripravenie tabuľky v databáze pre GateCalendar, export sql kódu
+* Pripravenie tabuľky v databáze pre Truck, export sql kódu
+* Pripravenie tabuľky v databáze pre TruckDriver, export sql kódu
+* Stránka kontaktných informácií - s využitím Bootstrap-u
+* Fungovanie tlačidla odhlásenia používateľa
 
 ## Úlohy na nasledujúci týždeň
-* Simona - 
-* Timotej - 
-* Dávid - 
-* Ondrej -
-* Všetci - 
+* Rozdelenie implementácie 
