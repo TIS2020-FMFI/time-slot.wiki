@@ -16,10 +16,9 @@
 * Rozdelenie úloh
 
 ## Výsledky stretnutia
-
-
-
-
+* Čítanie odpovedí na zaslané otázky
+* Ukážka návrhu
+ 
 ## Úlohy na nasledujúci týždeň
 * Simona - 
 * Timotej - 
