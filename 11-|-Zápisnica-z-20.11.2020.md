@@ -15,7 +15,6 @@
 * Návrh úloh na ďalší týždeň
 * Rozdelenie úloh
  
-## Otázky na zadávateľa
 
 ## Výsledky stretnutia
 * Čítanie odpovedí na zaslané otázky
@@ -24,8 +23,8 @@
 * Aktualizácia katalógu požiadaviek
  
 ## Úlohy na nasledujúci týždeň
-* Simona - 
-* Timotej - 
-* Ondrej - 
-* David - 
-* Všetci - 
+* Simona - Component diagram
+* Timotej - Component diagram
+* Ondrej - Front-end diagram
+* David - Front-end diagram
+* Všetci - Návrh
