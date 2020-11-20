@@ -14,13 +14,14 @@
 * Kontrolovanie minulo-týždňových úloh
 * Návrh úloh na ďalší týždeň
 * Rozdelenie úloh
-* Pripravenie ďalších otázok na zadávateľa
  
 ## Otázky na zadávateľa
 
 ## Výsledky stretnutia
 * Čítanie odpovedí na zaslané otázky
 * Ukážka návrhu
+* Pripravenie ďalších otázok na zadávateľa
+* Aktualizácia katalógu požiadaviek
  
 ## Úlohy na nasledujúci týždeň
 * Simona - 
