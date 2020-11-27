@@ -24,7 +24,7 @@
 * Upraviť v katalógu požiadaviek ohlaďom trvania time-slotu, že nebude trvať 2,5 hodiny ale x poďla toho čo dajú do konfigu.
 
 ## Otázky na zadávateľa
-* Ako často a v ktorý deň bude prebiehať automatické generovanie time-slotov na nadchádzajúce obdobie?
+* Ako často a v ktorý deň bude prebiehať automatické generovanie time-slotov na nadchádzajúce obdobie? Príklad problému, ktorý sa snažíme riešiť touto otázkou: Ak konfiguračný súbor obsahuje preddefinované dáta (dátami myslíme predlohu vytváraných time-slotov) napríklad na dni pondelok - piatok, v ktorý deň chceme, aby sa toto generovanie spúšťalo? Ak uvažujeme napríklad pondelok, ako často sa majú generovať? Teda či každý pondelok, každý druhý pondelok a pod.
 * Akým spôsobom budú zadávané konfiguračné údaje, ktoré sa majú takto v pravidelných intervaloch generovať? Na našom poslednom stretnutí sme uvažovali 2 možné spôsoby - buď prostredníctvom konfiguračného súboru, alebo samostatnej stránky ako súčasť systému, s funkciou "editora" týchto údajov.
 * Kto má prístup k editácii týchto konfiguračných údajov? Zamýšľame, že má okrem administrátora prístup aj niekto ďalší?
 * Predstavenie nového dizajnu rozhrania interného a externého disepečera *(priloženie príslušných obrázkov)*; názor zadávateľa.
