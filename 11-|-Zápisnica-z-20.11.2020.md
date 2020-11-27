@@ -24,10 +24,10 @@
 * Upraviť v katalógu požiadaviek ohlaďom trvania time-slotu, že nebude trvať 2,5 hodiny ale x poďla toho čo dajú do konfigu.
 
 ## Otázky na zadávateľa
-* Ktorý deň sa bude automaticky generovať time-slot rámp/nákladky?
-* Ako ďaleko do budúcnosti si vie nalistovať kalendár? Teda koľko dopredu sa budú generovať nové time-sloty?
-* Ukážka nového dizajnu interného a externého používateľa či sním budú súhlasiť.
-* Doplniť katalóg požiadaviek- ako pracuje databáza (treba to aj popísať alebo pridať priamo do databáze komentáre), pridať tam diagramy.
+* Ako často a v ktorý deň bude prebiehať automatické generovanie time-slotov na nadchádzajúce obdobie?
+* Akým spôsobom budú zadávané konfiguračné údaje, ktoré sa majú takto v pravidelných intervaloch generovať? Na našom poslednom stretnutí sme uvažovali 2 možné spôsoby - buď prostredníctvom konfiguračného súboru, alebo samostatnej stránky ako súčasť systému, s funkciou "editora" týchto údajov.
+* Kto má prístup k editácii týchto konfiguračných údajov? Zamýšľame, že má okrem administrátora prístup aj niekto ďalší?
+* Predstavenie nového dizajnu rozhrania interného a externého disepečera *(priloženie príslušných obrázkov)*; názor zadávateľa.
 
 ## Úlohy na nasledujúci týždeň
 * Simona - Component diagram
@@ -35,3 +35,4 @@
 * Ondrej - Front-end diagram
 * David - Front-end diagram
 * Všetci - Návrh
+* Doplniť katalóg požiadaviek- ako pracuje databáza (treba to aj popísať alebo pridať priamo do databáze komentáre), pridať tam diagramy.
