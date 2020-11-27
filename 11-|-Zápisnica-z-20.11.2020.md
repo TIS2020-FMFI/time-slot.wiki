@@ -21,7 +21,14 @@
 * Ukážka návrhu
 * Pripravenie ďalších otázok na zadávateľa
 * Aktualizácia katalógu požiadaviek
- 
+* Upraviť v katalógu požiadaviek ohlaďom trvania time-slotu, že nebude trvať 2,5 hodiny ale x poďla toho čo dajú do konfigu.
+
+## Otázky na zadávateľa
+* Ktorý deň sa bude automaticky generovať time-slot rámp/nákladky?
+* Ako ďaleko do budúcnosti si vie nalistovať kalendár? Teda koľko dopredu sa budú generovať nové time-sloty?
+* Ukážka nového dizajnu interného a externého používateľa či sním budú súhlasiť.
+* Doplniť katalóg požiadaviek- ako pracuje databáza (treba to aj popísať alebo pridať priamo do databáze komentáre), pridať tam diagramy.
+
 ## Úlohy na nasledujúci týždeň
 * Simona - Component diagram
 * Timotej - Component diagram
