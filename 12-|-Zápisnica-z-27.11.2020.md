@@ -27,4 +27,4 @@
 * Timotej - Prerobenie State-diagramu(anglická verzia)
 * Ondrej - Dorobenie front-endu
 * David - Návrh riešenia
-* Všetci - Návrh riešenia, aktualizácia katalógu požiadaviek 
+* Všetci - Návrh riešenia, aktualizácia katalógu požiadaviek , testovacie scenáre
