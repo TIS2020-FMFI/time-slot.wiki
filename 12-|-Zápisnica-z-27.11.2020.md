@@ -5,10 +5,10 @@
 **Prítomní:** Všetci
 
 ## Úlohy, ktoré boli spravené za minulý týždeň
-* Ondrej- UML class diagram front-end.
-* Simona- Začať Component diagram.   
-* Timotej- Prerobiť State diagram.
-* Dávid- UML class diagram front-end. 
+* Ondrej- Náčrt front-end, sumarizácia katalógu požiadaviek.
+* Simona- otázky zadávateľovi.     
+* Timotej- State diagram.
+* Dávid- Náčrt front-end, sumarizácia katalógu požiadaviek. 
 
 ## Agenda
 * Kontrolovanie minulo-týždňových úloh
@@ -17,11 +17,14 @@
  
 
 ## Výsledky stretnutia
+* Úprava Component diagramu
+* Ukážka front-end
+* Oboznámenie s novým kódom
 
  
 ## Úlohy na nasledujúci týždeň
-* Simona - Component diagram
-* Timotej - Component diagram
-* Ondrej - Front-end diagram
-* David - Front-end diagram
-* Všetci - Návrh
+* Simona - Component diagram, dohodnutie stretnutia
+* Timotej - Prerobenie State-diagramu(anglická verzia)
+* Ondrej - Dorobenie front-endu
+* David - Návrh riešenia
+* Všetci - Návrh riešenia, aktualizácia katalógu požiadaviek 
