@@ -7,7 +7,7 @@
 ## Úlohy, ktoré boli spravené za minulý týždeň
 * Ondrej- Náčrt front-end, sumarizácia katalógu požiadaviek.
 * Simona- otázky zadávateľovi.     
-* Timotej- State diagram.
+* Timotej- State diagram(slovenská verzia), návrhy dizajnu pre externého dispečera
 * Dávid- Náčrt front-end, sumarizácia katalógu požiadaviek. 
 
 ## Agenda
