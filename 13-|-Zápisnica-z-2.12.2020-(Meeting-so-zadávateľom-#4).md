@@ -6,7 +6,7 @@
 
 
 ## Agenda
-
+Stretnutie členov tímu so zadávateľom, prediskutovanie najnovších otázok ohľadom funkcií softvéru.
  
 
 ## Výsledky stretnutia
