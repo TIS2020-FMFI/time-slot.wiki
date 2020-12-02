@@ -27,7 +27,7 @@ Stretnutie členov tímu so zadávateľom, prediskutovanie najnovších otázok 
 * Prvé testovanie možné pravdepobne o 2 týždne.
 * Bližšie informácie ohľadom testovania a stretnutia bude pomocou e-mailovej komunikácie na ďalší týždeň.
 * Pri zmene otváracích hodin by bolo dobré keby bolo možné zadať od kedy to platí, teda dátumovo.
-
+* Treba vypýtať od zadávateľa dokument, ktorý posielajú externému dispečerovi 
 ## Vyplývajúce otázky
 * Nemáme jasne ako bude prebiehať generovanie time-slotov na sobotu? či to má byť funkcia ale dačo na stránke?
 * Ako často sa bude premazávať databáza time-slotov?
