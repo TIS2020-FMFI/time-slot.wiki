@@ -30,6 +30,7 @@ Stretnutie členov tímu so zadávateľom, prediskutovanie najnovších otázok 
 
 ## Vyplývajúce otázky
 * Nemáme jasne ako bude prebiehať generovanie time-slotov na sobotu? či to má byť funkcia ale dačo na stránke?
+* Ako často sa bude premazávať databáza time-slotov?
  
  
  
