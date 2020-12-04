@@ -18,6 +18,8 @@
  
 
 ## Výsledky stretnutia
+* Úprava súpisu požiadaviek.
+* Písanie testovacích scenárov
 *Budú dopísané po stretnutí s p. Petrovicom.
 
  
