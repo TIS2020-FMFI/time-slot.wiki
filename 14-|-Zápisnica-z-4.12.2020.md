@@ -25,4 +25,5 @@
 
  
 ## Úlohy na nasledujúci týždeň
-Všetci - Budeme pokračovať v programovaní.
+Simona - Ešte raz skontrolovať Katalóg požiadaviek a poslať ho zadávateľovi.
+Všetci - Budeme pokračovať v implementácií kódu.
