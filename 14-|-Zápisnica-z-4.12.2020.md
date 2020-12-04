@@ -20,7 +20,8 @@
 ## Výsledky stretnutia
 * Úprava súpisu požiadaviek.
 * Písanie testovacích scenárov
-*Budú dopísané po stretnutí s p. Petrovicom.
+* Otázky, ktoré vyplývali zo stretnutia sa so zadávateľom boli zodpovedané a vyriešené.
+* Budú dopísané po stretnutí s p. Petrovičom.
 
  
 ## Úlohy na nasledujúci týždeň
