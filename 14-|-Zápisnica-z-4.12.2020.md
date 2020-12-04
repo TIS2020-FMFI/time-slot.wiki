@@ -25,4 +25,4 @@
 
  
 ## Úlohy na nasledujúci týždeň
-Všetci- Budeme pokračovať v programovaní.
+Všetci - Budeme pokračovať v programovaní.
