@@ -18,7 +18,8 @@
  
 
 ## Výsledky stretnutia
-
+*Budú dopísané po stretnutí s p. Petrovicom.
 
  
 ## Úlohy na nasledujúci týždeň
+Všetci- Budeme pokračovať v programovaní.
