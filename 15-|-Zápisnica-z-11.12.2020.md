@@ -20,6 +20,7 @@
 ## Výsledky stretnutia
 * Ukážka kódu
 * Treba si rozdeliť zostávajúce úlohy z implementácie
+* Ramp disable - v configu bude disable button
 
  
 ## Úlohy na nasledujúci týždeň
