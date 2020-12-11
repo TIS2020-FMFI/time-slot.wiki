@@ -19,6 +19,7 @@
 
 ## Výsledky stretnutia
 * Ukážka kódu
+* Katalóg požiadaviek je schválený zadávateľom
 * Treba si rozdeliť zostávajúce úlohy z implementácie
 * Ramp disable - v configu bude disable button
 * Treba spraviť niečo, čo ich bude upozorňovať na nové notifikácie od externých dispečerov
