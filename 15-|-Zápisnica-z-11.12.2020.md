@@ -5,8 +5,8 @@
 **Prítomní:** Všetci
 
 ## Úlohy, ktoré boli spravené za minulý týždeň
-* Simona - Component diagram
-* Timotej - Prerobenie State-diagramu(anglická verzia)
+* Simona - Dorobenie Component diagram
+* Timotej - Implementácia 11, 12, 13
 * Ondrej - Dorobenie front-endu
 * David - Návrh riešenia
 
@@ -18,7 +18,9 @@
  
 
 ## Výsledky stretnutia
-
+* Ukážka kódu
+* Treba si rozdeliť zostávajúce úlohy z implementácie
 
  
 ## Úlohy na nasledujúci týždeň
+* Každý si vyberie nejakú úlohu z implementácie 
