@@ -21,6 +21,7 @@
 * Ukážka kódu
 * Treba si rozdeliť zostávajúce úlohy z implementácie
 * Ramp disable - v configu bude disable button
+* Treba spraviť niečo, čo ich bude upozorňovať na nové notifikácie od externých dispečerov
 
  
 ## Úlohy na nasledujúci týždeň
